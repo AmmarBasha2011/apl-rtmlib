@@ -3,7 +3,7 @@
  "package": "rtmlib",
  "version": "1.0.0",
  "title": "مكتبة rtmlib للغة APL",
- "description": "مكتبة rtmlib للغة APL. كلمات عربية للغة APL تلف حزمة rtmlib.",
+ "description": "تقدير أوضاع الجسم بأسماء عربية: النماذج الجاهزة والكشف.",
  "entry": "rtmlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
